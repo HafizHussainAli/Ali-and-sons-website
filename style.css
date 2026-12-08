@@ -330,3 +330,21 @@ nav a.l.on{border-bottom:2px solid var(--gold);padding-bottom:2px}
 .cband .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 @media(max-width:760px){.cband{margin:20px 4vw 40px;padding:30px 18px}.cband .row .btn{flex:1 1 100%;justify-content:center}}
 
+
+/* ===== FAQ ===== */
+.faq{padding-top:10px}
+.faqs{max-width:860px;margin:0 auto}
+.qa{background:#fff;border:1px solid #e6dfc6;border-radius:16px;margin-bottom:10px;overflow:hidden;transition:border-color .3s,box-shadow .3s}
+.qa.open{border-color:var(--gold);box-shadow:0 12px 26px -14px rgba(14,59,28,.35)}
+.q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 18px;border:0;background:none;text-align:left;font:700 1.05rem 'Source Sans 3',sans-serif;color:var(--green)}
+.q i{flex:none;position:relative;width:26px;height:26px;border-radius:50%;background:var(--sand);transition:background .3s,transform .35s}
+.q i:before,.q i:after{content:"";position:absolute;left:7px;right:7px;top:12px;height:2px;border-radius:2px;background:var(--green);transition:transform .35s,background .3s}
+.q i:after{transform:rotate(90deg)}
+.qa.open .q i{background:var(--gold);transform:rotate(180deg)}
+.qa.open .q i:after{transform:rotate(0)}
+.a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease}
+.qa.open .a{grid-template-rows:1fr}
+.a>div{overflow:hidden}
+.a p{padding:0 18px 18px;color:#35463a}
+.a a{color:var(--green);font-weight:700;border-bottom:2px solid var(--gold)}
+@media(max-width:760px){.q{font-size:1rem;padding:14px 14px}.a p{padding:0 14px 16px}}
