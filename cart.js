@@ -104,3 +104,7 @@ const _add=window.addToCart;window.addToCart=(n,s,p,q)=>{_add(n,s,p,q);toast("\u
 reveal();
 
 document.querySelectorAll(".phn").forEach(e=>e.textContent=PHONE_SHOW);
+
+/* FAQ accordion + question links */
+document.querySelectorAll(".qa .q").forEach(b=>b.onclick=()=>{const o=b.parentNode.classList.toggle("open");b.setAttribute("aria-expanded",o)});
+document.querySelectorAll(".wal").forEach(a=>a.href=wa("Assalam o Alaikum, I have a question."));
