@@ -108,3 +108,9 @@ document.querySelectorAll(".phn").forEach(e=>e.textContent=PHONE_SHOW);
 /* FAQ accordion + question links */
 document.querySelectorAll(".qa .q").forEach(b=>b.onclick=()=>{const o=b.parentNode.classList.toggle("open");b.setAttribute("aria-expanded",o)});
 document.querySelectorAll(".wal").forEach(a=>a.href=wa("Assalam o Alaikum, I have a question."));
+
+/* footer: shop name letter effect + phone/call links */
+document.querySelectorAll(".tel").forEach(a=>a.href="tel:+"+PHONE_INTL);
+document.querySelectorAll(".fbrand span").forEach(sp=>{const t=sp.textContent;sp.textContent="";let k=0;[...t].forEach(ch=>{const e=document.createElement("em");e.textContent=ch===" "?"\u00a0":ch;e.style.setProperty("--i",k++);sp.append(e)})});
+const fb=document.querySelector(".fbrand");
+if(fb){if(RM)fb.classList.add("in");else new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){fb.classList.add("in");o.disconnect()}},{threshold:.25}).observe(fb)}
