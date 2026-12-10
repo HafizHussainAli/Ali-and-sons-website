@@ -348,3 +348,41 @@ nav a.l.on{border-bottom:2px solid var(--gold);padding-bottom:2px}
 .a p{padding:0 18px 18px;color:#35463a}
 .a a{color:var(--green);font-weight:700;border-bottom:2px solid var(--gold)}
 @media(max-width:760px){.q{font-size:1rem;padding:14px 14px}.a p{padding:0 14px 16px}}
+
+/* ===== professional footer ===== */
+footer.ft{position:relative;overflow:hidden;background:linear-gradient(180deg,#0a2d15,#061c0d);color:#cdd8c8;text-align:left;padding:60px 5vw 0;font-size:1rem;margin-top:30px}
+footer.ft:before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,transparent,var(--gold2),transparent)}
+footer.ft:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-160px;top:-200px;background:radial-gradient(circle,rgba(224,184,78,.16),transparent 65%);pointer-events:none}
+.ft-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr;gap:40px}
+.ft-logo{display:inline-block;background:var(--cream);border-radius:16px;padding:6px 10px}
+.ft-logo img{display:block;height:84px}
+.ft-brand p{margin:16px 0;max-width:42ch;color:#b9c8b4}
+.ft-auth{display:inline-flex;align-items:center;gap:10px;background:var(--cream);color:var(--green);border-radius:12px;padding:8px 14px;font-weight:700;font-size:.85rem}
+.ft-auth img{height:34px;mix-blend-mode:multiply}
+.ft-act{display:flex;gap:10px;margin-top:18px}
+.ft-act a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;border:1px solid rgba(224,184,78,.55);color:var(--gold2);transition:background .25s,color .25s,transform .25s}
+.ft-act a:hover{background:var(--gold2);color:#1d1503;transform:translateY(-3px)}
+.ft-act .ic{width:20px;height:20px}
+.ft-col h4{font:700 1.1rem 'Playfair Display',serif;color:#fff;margin-bottom:16px;position:relative;padding-bottom:10px}
+.ft-col h4:after{content:"";position:absolute;left:0;bottom:0;width:34px;height:2px;background:var(--gold2)}
+.ft-col ul{list-style:none;padding:0;display:grid;gap:10px}
+footer.ft a{color:#cdd8c8;transition:color .2s,padding-left .2s}
+.ft-col a:hover{color:var(--gold2);padding-left:6px}
+.ft-ct li span{display:block;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:#8fa68c}
+.ft-bot{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center;margin-top:44px;padding:18px 0;border-top:1px solid rgba(255,255,255,.12);font-size:.88rem;color:#9fb29b}
+.totop{background:none;border:1px solid rgba(224,184,78,.55);color:var(--gold2);border-radius:999px;padding:6px 14px;font-weight:600;transition:background .25s,color .25s}
+.totop:hover{background:var(--gold2);color:#1d1503}
+.fbrand{position:relative;z-index:1;text-align:center;padding:30px 0 34px;line-height:1;user-select:none}
+.fbrand span{display:block}
+.fbrand .l1{font:800 clamp(2.5rem,11vw,9rem)/1 'Playfair Display',serif;letter-spacing:.02em;white-space:nowrap}
+.fbrand .l2{font:600 clamp(.8rem,3vw,1.9rem) 'Source Sans 3',sans-serif;letter-spacing:.6em;margin-top:10px;color:var(--gold2);padding-left:.6em}
+.fbrand em{display:inline-block;font-style:normal;opacity:0;color:#d4a937}
+.fbrand.in em{opacity:1;animation:letter .9s calc(var(--i)*70ms) cubic-bezier(.2,.8,.2,1) backwards,glint 4.5s calc(1.2s + var(--i)*140ms) ease-in-out infinite;transition:transform .25s}
+.fbrand.in em:hover{transform:translateY(-10px) scale(1.08)}
+@keyframes letter{from{opacity:0;transform:translateY(80%) rotateX(-60deg)}}
+@keyframes glint{0%,70%,100%{color:#d4a937;text-shadow:none}82%{color:#fff6cf;text-shadow:0 0 26px rgba(246,216,120,.85)}}
+.fbrand:after{content:"";display:block;width:0;height:3px;margin:20px auto 0;border-radius:3px;background:linear-gradient(90deg,transparent,var(--gold2),transparent);transition:width 1.6s .9s ease}
+.fbrand.in:after{width:min(560px,72%)}
+@media(max-width:900px){.ft-grid{grid-template-columns:1fr 1fr;gap:34px 24px}.ft-brand{grid-column:1/-1}}
+@media(max-width:760px){footer.ft{padding:44px 6vw 0}.ft-logo img{height:70px}.ft-bot{flex-direction:column;align-items:flex-start;margin-top:34px}.fbrand .l2{letter-spacing:.4em}}
+@media(prefers-reduced-motion:reduce){.fbrand em,.fbrand.in em{animation:none!important;opacity:1}.fbrand:after{width:min(560px,72%);transition:none}}
