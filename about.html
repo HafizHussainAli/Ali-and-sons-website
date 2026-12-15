@@ -22,15 +22,22 @@
     <button class="btn cart" onclick="openCart()"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg> <span class="tx">Order</span> <b id="cnt">0</b></button>
   </div>
 </div>
-<nav>
-  <a href="index.html"><img src="images/ali-and-sons-logo.jpg" alt="Ali &amp; Sons Distributors"></a>
-  <span class="sp"></span>
-  <a class="l" href="index.html">Home</a>
-  <a class="l on" href="about.html">About</a>
-  <div class="dd"><a class="l" href="products.html">Products &#9662;</a>
-    <div class="ddm"><a href="products.html">All products</a><a href="products.html#rice">Rice</a><a href="products.html#pulses">Pulses</a><a href="products.html#ghee">Desi Ghee</a><a href="products.html#spices">Spices</a><a href="products.html#water">Water</a></div></div>
-  <a class="l" href="why-us.html">Why us</a><a class="l" href="contact.html">Contact</a>
-</nav>
+<div class="mn" id="mn" role="navigation" aria-label="Main menu">
+  <div class="mn-in">
+    <a class="mn-brand" href="index.html" aria-label="Ali &amp; Sons Distributors - Home"><img src="images/ali-and-sons-logo.jpg" alt=""><span><b>ALI &amp; SONS</b><small>DISTRIBUTORS</small></span></a>
+    <button class="mn-burger" id="mnb" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="mn-links" id="mnl">
+      <a class="mn-a" href="index.html">Home</a>
+      <a class="mn-a on" href="about.html">About</a>
+      <div class="mn-dd"><a class="mn-a" href="products.html">Products <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg></a>
+        <div class="mn-menu"><div class="mn-card"><a class="mn-it" href="products.html#rice"><i>&#127834;</i><span><b>Rice</b><small>Basmati 1121, Sella, Gold</small></span></a><a class="mn-it" href="products.html#pulses"><i>&#129752;</i><span><b>Pulses</b><small>Dals, lobia and chana</small></span></a><a class="mn-it" href="products.html#ghee"><i>&#129480;</i><span><b>Desi Ghee</b><small>Khalis desi ghee</small></span></a><a class="mn-it" href="products.html#spices"><i>&#127798;&#65039;</i><span><b>Spices</b><small>Elaichi, kali mirch, zeera and more</small></span></a><a class="mn-it" href="products.html#water"><i>&#128167;</i><span><b>Water</b><small>Zafrani ka Pani</small></span></a><a class="mn-all" href="products.html">View all products &rarr;</a></div></div>
+      </div>
+      <a class="mn-a" href="why-us.html">Why us</a>
+      <a class="mn-a" href="contact.html">Contact</a>
+      <a class="mn-cta" href="products.html">Order now</a>
+    </div>
+  </div>
+</div>
 <div class="pghead"><h1>About Ali &amp; Sons Distributors</h1><p>Authorized Pure Zafarani distributors in Lahore, supplying shops, caterers and wholesalers in bulk.</p></div>
 
 <section>
