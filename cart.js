@@ -126,3 +126,17 @@ document.querySelectorAll("[data-count]").forEach(el=>{
   new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return;o.disconnect();const t0=performance.now();
     (function f(t){const k=Math.min(1,(t-t0)/1500),e=1-Math.pow(1-k,3);el.textContent=Math.round(to*e)+suf;if(k<1)requestAnimationFrame(f)})(t0)},{threshold:.6}).observe(el);
 });
+
+/* ===== main menu: sticky offset, mobile toggle, shadow on scroll ===== */
+(function(){
+  const mn=document.getElementById("mn");if(!mn)return;
+  const tb=document.querySelector(".top"),btn=document.getElementById("mnb");
+  const off=()=>document.documentElement.style.setProperty("--tb",(tb?tb.offsetHeight:46)+"px");
+  off();addEventListener("resize",off);addEventListener("load",off);
+  const close=()=>{mn.classList.remove("open");btn.setAttribute("aria-expanded","false");btn.setAttribute("aria-label","Open menu")};
+  btn.onclick=()=>{const o=mn.classList.toggle("open");btn.setAttribute("aria-expanded",o);btn.setAttribute("aria-label",o?"Close menu":"Open menu")};
+  mn.querySelectorAll(".mn-links a").forEach(a=>a.addEventListener("click",close));
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+  document.addEventListener("click",e=>{if(!mn.contains(e.target))close()});
+  const sc=()=>mn.classList.toggle("sc",scrollY>12);addEventListener("scroll",sc,{passive:true});sc();
+})();
