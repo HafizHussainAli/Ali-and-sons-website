@@ -487,8 +487,6 @@ nav a.l{white-space:nowrap}
 .bh em{font-style:italic;color:var(--gold2)}
 .sw{display:inline-block;will-change:transform,opacity}
 .bside p{color:#dbe6d4;max-width:32ch;margin-bottom:16px}
-.bplate{perspective:900px;will-change:transform,opacity;filter:drop-shadow(0 30px 30px rgba(0,0,0,.45))}
-.bplate svg{display:block;width:100%;height:auto;overflow:visible}
 .smoke path{transform-box:fill-box;transform-origin:50% 100%;animation:smk 4.6s ease-out infinite;animation-delay:var(--d);opacity:0}
 @keyframes smk{0%{transform:translateY(46px) scaleX(.8);opacity:0}22%{opacity:.8}100%{transform:translateY(-70px) scaleX(1.25);opacity:0}}
 .bhint{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);z-index:3;color:var(--gold2);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;text-align:center}
@@ -509,3 +507,18 @@ nav a.l{white-space:nowrap}
  .bprog{display:none}
  .bhint{bottom:8px}.bhint i{height:16px}
 }
+
+/* biryani section v2: real pack photos + optional biryani photo */
+.bplate{position:relative;width:100%}
+.bpl-packs{position:relative;aspect-ratio:6/5}
+.has-photo .bpl-packs{display:none}
+.bpl-photo{display:block;width:100%;height:auto;filter:drop-shadow(0 26px 26px rgba(0,0,0,.5));will-change:transform,opacity}
+.bpod{position:absolute;left:2%;right:2%;bottom:0;height:17%;border-radius:50%;background:radial-gradient(ellipse at 50% 30%,#fff,#ddd5bf 60%,#b7ae95);border:2px solid var(--gold);box-shadow:0 26px 40px rgba(0,0,0,.55),0 0 60px rgba(224,184,78,.35)}
+.pk{position:absolute;background:var(--cream);border:2px solid var(--gold);border-radius:14px;padding:6px;box-shadow:0 22px 38px -8px rgba(0,0,0,.65);will-change:transform,opacity}
+.pk img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.pk2{width:40%;left:30%;bottom:9%;z-index:3}
+.pk1{width:31%;left:2%;bottom:12%;rotate:-8deg;z-index:2}
+.pk3{width:31%;right:2%;bottom:12%;rotate:8deg;z-index:2}
+.bsmoke{position:absolute;left:0;width:100%;bottom:calc(100% - 70px);overflow:visible;pointer-events:none;z-index:4}
+.has-photo .bsmoke{bottom:calc(100% - 20px)}
+@media(max-width:900px){.bplate{width:min(310px,80vw);margin:0 auto}}
