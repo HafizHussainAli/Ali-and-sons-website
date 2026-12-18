@@ -508,17 +508,21 @@ nav a.l{white-space:nowrap}
  .bhint{bottom:8px}.bhint i{height:16px}
 }
 
-/* biryani section v2: real pack photos + optional biryani photo */
+/* bowl: shared steam placement, hero bowl, scroll section bowl */
 .bplate{position:relative;width:100%}
-.bpl-packs{position:relative;aspect-ratio:6/5}
-.has-photo .bpl-packs{display:none}
-.bpl-photo{display:block;width:100%;height:auto;filter:drop-shadow(0 26px 26px rgba(0,0,0,.5));will-change:transform,opacity}
-.bpod{position:absolute;left:2%;right:2%;bottom:0;height:17%;border-radius:50%;background:radial-gradient(ellipse at 50% 30%,#fff,#ddd5bf 60%,#b7ae95);border:2px solid var(--gold);box-shadow:0 26px 40px rgba(0,0,0,.55),0 0 60px rgba(224,184,78,.35)}
-.pk{position:absolute;background:var(--cream);border:2px solid var(--gold);border-radius:14px;padding:6px;box-shadow:0 22px 38px -8px rgba(0,0,0,.65);will-change:transform,opacity}
-.pk img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
-.pk2{width:40%;left:30%;bottom:9%;z-index:3}
-.pk1{width:31%;left:2%;bottom:12%;rotate:-8deg;z-index:2}
-.pk3{width:31%;right:2%;bottom:12%;rotate:8deg;z-index:2}
-.bsmoke{position:absolute;left:0;width:100%;bottom:calc(100% - 70px);overflow:visible;pointer-events:none;z-index:4}
-.has-photo .bsmoke{bottom:calc(100% - 20px)}
-@media(max-width:900px){.bplate{width:min(310px,80vw);margin:0 auto}}
+.bpl-photo{display:block;width:100%;height:auto;filter:drop-shadow(0 30px 28px rgba(0,0,0,.5));will-change:transform,opacity}
+.bsmoke{position:absolute;left:0;width:100%;top:7%;bottom:auto;transform:translateY(-73%);overflow:visible;pointer-events:none;z-index:4}
+.hb{position:relative;width:min(580px,100%);will-change:transform}
+.hb-wrap{position:relative}
+.hb-tilt{transition:transform .2s ease-out;position:relative;z-index:3}
+.hb-img{display:block;width:100%;height:auto;filter:drop-shadow(0 34px 28px rgba(0,0,0,.5));animation:bowlIn 1.5s cubic-bezier(.2,.8,.2,1) .2s backwards,bowlFloat 6s ease-in-out 1.8s infinite alternate}
+@keyframes bowlIn{from{opacity:0;transform:translateY(140px) scale(.65) rotate(-8deg)}}
+@keyframes bowlFloat{to{transform:translateY(-12px) rotate(.7deg)}}
+.hb-glow{position:absolute;left:50%;top:50%;width:112%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(224,184,78,.42),transparent 64%);animation:gl 4s ease-in-out infinite alternate;pointer-events:none}
+@keyframes gl{from{opacity:.6;transform:translate(-50%,-50%) scale(.94)}to{opacity:1;transform:translate(-50%,-50%) scale(1.06)}}
+.hb-ring{position:absolute;left:50%;top:50%;width:104%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1px dashed rgba(224,184,78,.5);animation:spin 45s linear infinite;pointer-events:none}
+.hb-grains{position:absolute;inset:-14% -4% -4%;z-index:5;pointer-events:none;overflow:hidden}
+.hb-grains span{position:absolute;top:-6%;width:5px;height:15px;border-radius:50%;background:linear-gradient(#fffdf3,#e6d7a6);box-shadow:0 0 6px rgba(255,255,255,.5);transform:scale(var(--s));animation:fall var(--t) linear var(--w) infinite;opacity:0}
+@keyframes fall{0%{transform:translateY(0) rotate(0) scale(var(--s));opacity:0}12%{opacity:.95}100%{transform:translateY(520px) rotate(420deg) scale(var(--s));opacity:0}}
+@media(max-width:900px){.bplate{width:min(340px,88vw);margin:0 auto}}
+@media(max-width:760px){.hb{width:min(420px,96%)}}
